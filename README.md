@@ -75,3 +75,9 @@ Source: `Pixathon_2026_Certificate_-_Maithili_Ashtaputre.pdf`
 </table>
 
 Source: to be added
+
+## 4. Python Project Exhibition
+
+| Certificate | Issuing Organization | Date | Description |
+|---|---|---|---|
+| Python Project Exhibition – Certificate of Participation | Department of First Year Engineering, MIT-WPU, Pune | 1 December 2026 | Participated in the First Year Engineering Python Project Exhibition. |
